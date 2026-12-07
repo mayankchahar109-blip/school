@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e9f5e9">
+  <meta name="description" content="School website — Nursery से कक्षा 10 तक गुणवत्तापूर्ण शिक्षा.">
+  <title>School Website</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>📍 <span data-school-address>TEEKRI ROAD AGRA</span></span>
+      <a href="tel:8650473325" data-school-phone>☎ 8650473325</a>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#" aria-label="School home">
+        <img src="assets/logo.svg" alt="" class="brand-logo">
+        <span><strong><span data-school-name>YOUR SCHOOL NAME</span></strong><small>LEARN • GROW • SHINE</small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="मेन्यू खोलें" aria-expanded="false">☰</button>
+      <nav id="mainNav">
+        <a href="#home">Home</a><a href="#about">About Us</a><a href="#facilities">Facilities</a>
+        <a href="#admission">Admissions</a><a href="#contact">Contact</a>
+        <a class="nav-login" href="#login">Login <span>↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span></span> WELCOME TO <span data-school-name>YOUR SCHOOL NAME</span></div>
+          <h1>हर बच्चे में छुपी<br><em>प्रतिभा को</em> निखारें।</h1>
+          <p class="hero-lead">A place where young minds learn, grow and shine. शिक्षा, संस्कार और उज्ज्वल भविष्य की ओर एक कदम।</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#admission">Admission Enquiry <span>→</span></a>
+            <a class="btn btn-light" href="#about">Explore School</a>
+          </div>
+          <div class="hero-note"><span class="note-icon">✦</span><span><b>Nursery to Class 10</b><small>Learning with care, confidence and values</small></span></div>
+        </div>
+        <div class="hero-art-wrap">
+          <div class="sun"></div><div class="art-blob"></div>
+          <img class="hero-art" src="assets/school-scene.svg" alt="Illustration of a welcoming school building and school bus">
+          <div class="float-card float-one"><span>✏️</span><b>Learn</b><small>Every day</small></div>
+          <div class="float-card float-two"><span>🌱</span><b>Grow</b><small>Together</small></div>
+          <div class="hero-sticker">A bright<br>future starts<br><b>here!</b> ✨</div>
+        </div>
+      </div>
+      <div class="hero-wave"></div>
+    </section>
+
+    <section class="quick-facts">
+      <div class="container facts-grid">
+        <div><span class="fact-icon">🎒</span><span><b>Nursery – 10th</b><small>Classes</small></span></div>
+        <div><span class="fact-icon">🚌</span><span><b>Transport</b><small>Van facility</small></span></div>
+        <div><span class="fact-icon">📚</span><span><b>Learning</b><small>With values</small></span></div>
+        <div><span class="fact-icon">🤝</span><span><b>Care & Support</b><small>For every child</small></span></div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-visual">
+          <div class="photo-placeholder"><span>🏫</span><b>Our School</b><small>School photographs can be added here</small></div>
+          <div class="round-seal"><span data-school-short>YOUR</span><br><small>SCHOOL</small></div>
+        </div>
+        <div class="section-copy">
+          <div class="eyebrow">ABOUT OUR SCHOOL</div>
+          <h2>Building a strong<br><em>foundation for life.</em></h2>
+          <p>हमारे स्कूल में हमारा उद्देश्य बच्चों को ऐसा सीखने का वातावरण देना है जहाँ वे ज्ञान, आत्मविश्वास और अच्छे संस्कारों के साथ आगे बढ़ें।</p>
+          <p>हम Nursery से Class 10 तक विद्यार्थियों की शैक्षणिक और व्यक्तिगत प्रगति पर ध्यान देते हैं।</p>
+          <a class="text-link" href="#contact">Know more about us <span>→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section facilities-section" id="facilities">
+      <div class="container">
+        <div class="section-heading"><div class="eyebrow">A HAPPY PLACE TO LEARN</div><h2>School <em>Facilities</em></h2><p>बच्चों के सीखने और आगे बढ़ने के लिए सहयोगी सुविधाएँ।</p></div>
+        <div class="facility-grid">
+          <article class="facility-card"><span class="facility-icon green">📖</span><h3>Learning Environment</h3><p>सीखने, सवाल पूछने और अपनी प्रतिभा दिखाने के लिए प्रोत्साहित वातावरण।</p></article>
+          <article class="facility-card"><span class="facility-icon yellow">🚌</span><h3>Transport Facility</h3><p>विद्यार्थियों के लिए स्कूल वैन / ट्रांसपोर्ट सुविधा।</p></article>
+          <article class="facility-card"><span class="facility-icon pink">🌟</span><h3>All-round Growth</h3><p>शिक्षा के साथ आत्मविश्वास, अनुशासन और अच्छे संस्कारों पर ध्यान।</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="admission-band" id="admission">
+      <div class="container admission-inner"><div><div class="eyebrow">ADMISSIONS</div><h2>Give your child a bright start.</h2><p>Admission enquiry के लिए स्कूल से संपर्क करें। Online admission form अगली वेबसाइट अपडेट में जोड़ा जाएगा।</p></div><a class="btn btn-white" href="tel:8650473325">Call for Admission <span>→</span></a></div>
+    </section>
+
+    <section class="section login-section" id="login">
+      <div class="container">
+        <div class="section-heading"><div class="eyebrow">PORTAL ACCESS</div><h2>Welcome <em>Back!</em></h2><p>अपने portal में प्रवेश करने के लिए अपना login चुनें।</p></div>
+        <div class="login-grid">
+          <button class="login-card parent" data-role="parent"><span class="login-emoji">👨‍👩‍👧</span><span class="login-title">Parents Login</span><span class="login-desc">बच्चे की जानकारी और अपडेट</span><span class="login-arrow">→</span></button>
+          <button class="login-card teacher" data-role="teacher"><span class="login-emoji">👩‍🏫</span><span class="login-title">Teacher Login</span><span class="login-desc">कक्षा और उपस्थिति प्रबंधन</span><span class="login-arrow">→</span></button>
+          <button class="login-card admin" data-role="admin"><span class="login-emoji">🧑‍💼</span><span class="login-title">Admin Login</span><span class="login-desc">School administration portal</span><span class="login-arrow">→</span></button>
+        </div>
+        <div class="login-panel" id="loginPanel" hidden>
+          <button class="close-panel" id="closePanel" aria-label="बंद करें">×</button>
+          <div class="eyebrow" id="loginRoleLabel">PORTAL LOGIN</div>
+          <h3 id="loginTitle">Login to your account</h3>
+          <p id="loginHelp">अपने registered mobile number पर OTP प्राप्त करें।</p>
+          <form id="loginForm">
+            <label for="mobile">Registered mobile number</label>
+            <div class="phone-field"><span>+91</span><input id="mobile" name="mobile" type="tel" inputmode="numeric" maxlength="10" placeholder="10-digit mobile number" required pattern="[6-9][0-9]{9}"></div>
+            <button class="btn btn-primary submit-btn" id="sendOtp" type="submit">Send OTP <span>→</span></button>
+          </form>
+          <div class="otp-area" id="otpArea" hidden><label for="otp">Enter OTP</label><input id="otp" type="text" inputmode="numeric" maxlength="6" placeholder="6-digit OTP"><button class="btn btn-primary submit-btn" id="verifyOtp" type="button">Verify & Login</button></div>
+          <p class="form-message" id="formMessage" role="status"></p>
+          <small class="security-note">Security: student records are never opened using a phone number alone. OTP verification and school-assigned account permissions are required.</small>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="container footer-grid">
+      <div class="footer-brand"><a class="brand" href="#"><img src="assets/logo.svg" class="brand-logo" alt=""><span><strong><span data-school-name>YOUR SCHOOL NAME</span></strong><small>LEARN • GROW • SHINE</small></span></a><p>शिक्षा, संस्कार और उज्ज्वल भविष्य।</p></div>
+      <div><h3>Quick Links</h3><a href="#about">About Us</a><a href="#facilities">Facilities</a><a href="#admission">Admissions</a><a href="#login">Login</a></div>
+      <div><h3>Contact Us</h3><p>📍 <span data-school-address>TEEKRI ROAD AGRA</span></p><p>☎ <a href="tel:8650473325" data-school-phone>8650473325</a></p><p>Principal: <span data-school-principal>BHISAM CHAHAR</span></p></div>
+    </div>
+    <div class="footer-bottom"><div class="container"><span>© <span id="year"></span> <span data-school-name>YOUR SCHOOL NAME</span>. All rights reserved.</span><span><span data-footer-credit>Made by Mayank Chahar</span></span></div></div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script>
+  <script src="school-settings.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
